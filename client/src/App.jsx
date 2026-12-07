@@ -3,13 +3,6 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import "./App.css";
 
-// Portfolio project data displayed on the Projects page
-const projects = [
-  { title: "Cybersecurity Planet", type: "Cybersecurity education", description: "A cybersecurity learning platform that presents security concepts through a focused, accessible web experience.", outcome: "Built the platform with Next.js and TypeScript. Outcome: Created and deployed an accessible cybersecurity learning website for exploring digital security concepts.", image: "/projects/cybersecurity-planet.png", url: "https://github.com/Black-widow-codes/Cybersecurity-Planet" },
-  { title: "CareGuardian", type: "Digital health platform", description: "A Patient Safety Intelligence Platform that helps healthcare teams identify discharge risks before patients leave hospital.", outcome: "Developed the platform with Next.js, React, TypeScript, PostgreSQL, Prisma, and Docker. Outcome: Produced a working patient-safety prototype for identifying potential discharge risks.", image: "/projects/careguardian.png", url: "https://github.com/Black-widow-codes/CareGuardian" },
-  { title: "Brightwell Children's Clinic", type: "HTML / CSS / JavaScript", description: "A hospital website created as a college project with pages for services, telemedicine, remote monitoring, and parent resources.", outcome: "Created the structured, responsive healthcare information experience. Outcome: Delivered a responsive hospital website that organizes services, telemedicine, remote monitoring, and parent resources.", image: "/projects/brightwell-clinic.png", url: "https://github.com/Black-widow-codes/My_html_project" },
-];
-
 // Services offered and displayed on the Services page
 const services = ["Technical support and troubleshooting", "Web design and development", "Digital security and privacy awareness", "Plain-language technology writing", "Digital health workflow analysis", ];
 

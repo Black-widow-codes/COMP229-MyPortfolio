@@ -34,7 +34,7 @@ function AdminDashboard() {
 
   // Projects state
   const [projects, setProjects] = useState([]);
-  const [projectsLoading, setProjectsLoading] = useState(true);
+ const [projectsLoading, setProjectsLoading] = useState(isAdmin);
   const [projectError, setProjectError] = useState("");
   const [projectSuccess, setProjectSuccess] = useState("");
   const [projectSaving, setProjectSaving] = useState(false);
@@ -47,7 +47,7 @@ function AdminDashboard() {
   // Qualifications state
   const [qualifications, setQualifications] = useState([]);
   const [qualificationsLoading, setQualificationsLoading] =
-    useState(true);
+  useState(isAdmin);
   const [qualificationError, setQualificationError] = useState("");
   const [qualificationSuccess, setQualificationSuccess] =
     useState("");
@@ -64,10 +64,8 @@ function AdminDashboard() {
   // Load projects and qualifications
   useEffect(() => {
     if (!isAdmin) {
-      setProjectsLoading(false);
-      setQualificationsLoading(false);
-      return;
-    }
+  return;
+}
 
     async function loadProjects() {
       try {
